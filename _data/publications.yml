@@ -49,7 +49,7 @@ main:
     authors: <strong>Zihao Xin</strong>, Hongyuan Wang, Ji Zhang
     conference_short: SCI
     conference: Computers and Electrical Engineering (SCI Ⅱ)
-    pdf: https://www.sciencedirect.com/science/article/pii/S0045790622006784
+    # pdf: https://www.sciencedirect.com/science/article/pii/S0045790622006784
     image: ./assets/img/paper/snowpoint.jpg
 
   - title: "Efficient Detection Model of Steel Strip Surface Defects Based on YOLO-V7"
