@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="OrbitVLN: a skill-orchestrated, edge-deployable framework for panoramic vision-and-language navigation with circular spatial reasoning and Adaptive Panorama Querying.">
+  <meta property="og:title" content="OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation" />
+  <meta property="og:description" content="A skill-orchestrated, edge-deployable framework for panoramic vision-and-language navigation." />
+  <meta property="og:url" content="https://allenxinn.github.io/OrbitVLN/" />
+  <meta property="og:image" content="https://allenxinn.github.io/OrbitVLN/static/images/framework.png" />
+  <meta name="twitter:title" content="OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation">
+  <meta name="twitter:description" content="A skill-orchestrated, edge-deployable framework for panoramic vision-and-language navigation.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://allenxinn.github.io/OrbitVLN/static/images/framework.png">
+  <meta name="keywords" content="OrbitVLN, panoramic VLN, vision-and-language navigation, circular spatial reasoning, Adaptive Panorama Querying, edge deployment, robot navigation">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation</title>
+  <link rel="canonical" href="https://allenxinn.github.io/OrbitVLN/">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="static/images/orbitvln.svg">
+  <link rel="stylesheet" href="static/css/home.css">
+  <script defer src="static/js/home.js"></script>
+</head>
+<body id="top">
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="#top">
+        <img src="static/images/orbitvln.svg" alt="">OrbitVLN
+      </a>
+      <div class="links">
+        <a href="#overview">Overview</a>
+        <a href="#demos">Demos</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#BibTeX">BibTeX</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="overview">
+      <svg class="sky" viewBox="0 0 1440 620" preserveAspectRatio="none" aria-hidden="true">
+        <g id="orbits" fill="none" stroke="#a4aff9" stroke-width="1">
+          <ellipse cx="40" cy="318" rx="375" ry="112" transform="rotate(-32 40 318)"/>
+          <ellipse cx="40" cy="318" rx="453" ry="143" transform="rotate(-32 40 318)" stroke-dasharray="4 6"/>
+          <ellipse cx="40" cy="318" rx="530" ry="178" transform="rotate(-32 40 318)"/>
+          <g fill="#7586f6" stroke="white" stroke-width="3" transform="rotate(-32 40 318)">
+            <circle cx="227.5" cy="221" r="7"/><circle cx="40" cy="461" r="5"/>
+            <circle cx="305" cy="164" r="4"/>
+          </g>
+        </g>
+        <use href="#orbits" transform="translate(1440 580) rotate(180)"/>
+      </svg>
+      <h1><span>OrbitVLN</span> Circular Spatial Reasoning for Panoramic<br> Vision-and-Language Navigation</h1>
+      <div class="authors">
+        <span><a href="https://allenxinn.github.io/" target="_blank" rel="noopener noreferrer">Zihao Xin</a><sup>1</sup></span>,
+        <span><a href="https://cslwt.github.io/" target="_blank" rel="noopener noreferrer">Wentong Li</a><sup>1,&dagger;,&Dagger;</sup></span>,
+        <span><a href="https://scholar.google.com/citations?user=iuNZ9ocAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Ning Zhang</a><sup>2</sup></span>,
+        <span><a href="https://yyyyyxq.github.io/" target="_blank" rel="noopener noreferrer">Xuqi Yang</a><sup>2</sup></span>,
+        <span>Ziyuan Huang<sup>1</sup></span>,
+        <span><a href="https://scholar.google.com/citations?user=Uk43cI4AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Bin Wang</a><sup>3</sup></span>,
+        <span><a href="https://sites.google.com/site/firmamentqj/" target="_blank" rel="noopener noreferrer">Jie Qin</a><sup>1</sup></span>,
+        <span><a href="https://scholar.google.com/citations?user=-mAks_AAAAAJ&amp;hl" target="_blank" rel="noopener noreferrer">Sheng-Jun Huang</a><sup>1,&dagger;</sup></span>
+      </div>
+      <div class="institutes">
+        <span><sup>1</sup>Nanjing University of Aeronautics and Astronautics</span>
+        <span><sup>2</sup>Beijing Institute of Technology</span>
+        <span><sup>3</sup>Nanyang Technological University</span>
+      </div>
+      <p class="roles"><sup>&Dagger;</sup>Project Lead, &nbsp; <sup>&dagger;</sup>Corresponding authors</p>
+      <div class="actions">
+        <!-- Replace disabled buttons with anchors when public URLs are available. -->
+        <button disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H5V2h1M14 2v6h5M9 12h6M9 16h5"/></svg> Paper <small>Coming Soon</small></button>
+        <a href="https://github.com/AllenXinn/OrbitVLN" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg> Code <small></small></a>
+        <a href="#BibTeX"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7v7l-5 5H3l4-5H3zM14 6h7v7l-5 5h-2l4-5h-4z"/></svg> BibTeX</a>
+      </div>
+    </section>
+    <section id="demos" aria-labelledby="demo-title">
+      <h2 id="demo-title">Real World Demos</h2>
+      <video src="static/videos/orbitvln_go2_video2.mp4" aria-label="Unitree Go2 demo 1" muted loop controls playsinline preload="metadata"></video>
+      <div class="choices" role="group" aria-label="Select real-world demo">
+        <button aria-pressed="true" data-file="orbitvln_go2_video2.mp4">Go2 · 01</button>
+        <button aria-pressed="false" data-file="orbitvln_go2_video1.mp4">Go2 · 02</button>
+        <button aria-pressed="false" data-file="orbitvln_g1_video.mp4">G1</button>
+      </div>
+      <p class="caption">Real-world navigation on the quadruped Unitree Go2 and humanoid Unitree G1 platforms, using an Insta360 X5 panoramic camera and an NVIDIA Jetson Orin onboard.</p>
+    </section>
+    <div class="metrics">
+      <div><strong>76.1%</strong>R2R-CE Success Rate<small>OrbitVLN-4B</small></div>
+      <div><strong>75.6%</strong>RxR-CE Success Rate<small>OrbitVLN-4B</small></div>
+      <div><strong>2.4G</strong>GPU Memory<small>OrbitVLN-0.8B</small></div>
+    </div>
+    <section class="paper">
+      <h2>Abstract</h2>
+      <p>Most Vision-and-Language Navigation (VLN) methods rely on limited forward-facing views, requiring robots to move to observe other directions and risking missed navigation cues outside the field of view. Panoramic vision captures the circumferential coverage at a single robot pose yet introduces visual redundancy, computational overhead, semantic ambiguity across directions, and discrepancies between visual and geometric representations. To address these challenges, we propose OrbitVLN, a skill-orchestrated, edge-deployable panoramic VLN framework that integrates circular spatial reasoning, active panoramic perception, and modular skill execution. Specifically, OrbitVLN organizes the navigation process into three collaborative layers including perception, planning, and control coordinated by a high-level vision-language model (VLM). This design allows the VLM to focus on instruction understanding, spatial reasoning, and task-driven skill orchestration, while delegating low-level visual processing, geometric goal localization, and motion execution to specialized skills. To balance visual coverage and inference cost, we introduce Adaptive Panorama Querying (APQ), a forward-first, panorama-on-demand perception strategy. Based on the instruction, historical context, and forward visual cues, the VLM autonomously determines whether to request a panorama at the same robot pose. By anchoring spatial reasoning to the forward view and supplementing it with circumferential evidence when necessary, APQ reduces redundant visual input while providing more spatial information for key navigation decisions. By decoupling high-level semantic navigation from low-level sensor processing and robot-specific kinematics, OrbitVLN provides a scalable VLN framework across sensor configurations and robotic platforms.</p>
+      <h2>Framework Overview</h2>
+      <figure>
+        <button class="zoom" type="button" aria-label="Enlarge OrbitVLN framework">
+          <img src="static/images/framework.png" class="pipeline image" alt="OrbitVLN framework" width="1600" height="644" loading="lazy">
+        </button>
+        <figcaption><b>Overview of OrbitVLN.</b> OrbitVLN adopts an edge-deployable, cross-platform architecture that decouples high-level navigation reasoning from sensor-dependent perception and robot-specific execution through three collaborative skill layers. Adaptive Panorama Querying follows a forward-first, panorama-on-demand strategy: the VLM makes navigation decisions based on forward-facing visual evidence and selectively requests a panoramic observation at the same robot pose when additional circumferential information is required.</figcaption>
+      </figure>
+    </section>
+    <section class="paper" id="method">
+      <h2>Skill-Orchestrated Panoramic Navigation</h2>
+      <div class="pair">
+        <div><p>OrbitVLN organizes navigation as a closed-loop system coordinated by a high-level VLM and executed through multiple composable skills. Its central idea is to decompose the navigation task into three collaborative layers &mdash; perception, planning, and control &mdash; and to decouple high-level semantic reasoning from low-level environmental interaction through unified skill interfaces. Perception skills process raw sensor data and produce unified visual observations, navigation candidates, and their geometric correspondences. Planning skills convert local goals specified by the model into geometrically feasible paths, while control skills execute finite-length path segments and return new observations. A skill orchestrator invokes the appropriate skills based on the model's outputs, forming a continuous perception&ndash;reasoning&ndash;execution loop.</p><p>Because sensor-dependent visual processing, geometric goal localization, path planning, and robot motion control are encapsulated behind unified interfaces, different sensor configurations can be integrated by replacing the corresponding perception skills, and different robotic platforms can be accommodated by adapting their planning and control skills &mdash; without modifying the high-level semantic navigation architecture.</p></div>
+        <figure>
+        <button class="zoom" type="button" aria-label="Enlarge Parameter, memory, and accuracy comparison">
+          <img src="static/images/model_mem_sr.png" alt="Parameter, memory, and accuracy comparison" width="800" height="570" loading="lazy">
+        </button>
+        <figcaption><b>Comparison with existing methods.</b> OrbitVLN has fewer parameters, lower GPU memory consumption, and better navigation accuracy.</figcaption>
+      </figure>
+      </div>
+      <h2>Adaptive Panorama Querying</h2>
+      <p>Continuously feeding high-resolution panoramic images into a VLM generates a large number of visual tokens and substantial computational and memory overhead, which is further amplified by the accumulation of historical observations during long-horizon navigation. Meanwhile, the horizontal coordinates of equirectangular projection (ERP) images are periodic, and semantic information from multiple directions can introduce directional confusion and visual distractions. Adaptive Panorama Querying (APQ) therefore uses the forward-facing view as the default entry point for navigation decisions while allowing the model to request a panoramic observation at the same pose when necessary.</p>
+      <p>APQ follows a forward-first, panorama-on-demand observation strategy. After an initial panoramic image is acquired to establish the circumferential spatial context, the model predicts whether a panoramic query is necessary based on the current instruction, historical context, and forward visual evidence. If not, it directly generates a navigation decision from the forward-facing observation; otherwise, the system retrieves the panoramic image at the same robot pose and provides it as supplementary visual evidence. This forward-anchoring mechanism helps alleviate directional ambiguity arising from the periodic representation of ERP images and turns panoramic perception from continuous visual input into a navigation-driven active perception process.</p>
+      <h2>Real-World Deployment</h2>
+      <figure>
+        <button class="zoom" type="button" aria-label="Enlarge OrbitVLN real-world deployment on Unitree Go2 and G1 robots">
+          <img src="static/images/realworld_sum.jpg" alt="OrbitVLN real-world deployment on Unitree Go2 and G1 robots" width="1400" height="597" loading="lazy">
+        </button>
+        <figcaption><b>Real-world deployment of OrbitVLN on Unitree Go2 and G1 robots.</b> All three OrbitVLN variants support efficient on-device inference, allowing the model size to be selected according to hardware capabilities and the desired decision frequency. In our real-world experiments, we use an Insta360 X5 panoramic camera as the visual sensing device and an NVIDIA Jetson Orin as the onboard computing platform, and evaluate navigation on both quadrupedal and humanoid robot platforms.</figcaption>
+      </figure>
+      <!-- <figure>
+        <button class="zoom" type="button" aria-label="Enlarge OrbitVLN real-world navigation across scenarios">
+          <img src="static/images/real_sum.png" alt="OrbitVLN real-world navigation across scenarios" width="1400" height="1167" loading="lazy">
+        </button>
+        <figcaption><b>Navigation across diverse scenarios.</b> Experiments on quadruped and humanoid robots cover varied environments, including challenging conditions such as glare and low light, demonstrating strong robustness and transfer across multiple robotic platforms.</figcaption>
+      </figure> -->
+    </section>
+    <section class="paper" id="results">
+      <h2>Experimental Results</h2>
+      <p>We evaluate OrbitVLN against state-of-the-art methods on the Val-Unseen splits of R2R-CE and RxR-CE. OrbitVLN is available in three model sizes (0.8B, 2B, and 4B), all of which support deployment on low-power edge devices. OrbitVLN-4B achieves success rates of 76.1% and 75.6% on R2R-CE and RxR-CE, respectively, with a peak GPU memory consumption of only 10 GB.</p>
+      <div class="scroll" role="region" tabindex="0" aria-label="Benchmark results">
+        <table class="results-table">
+        <thead>
+        <tr>
+          <th rowspan="2">Method</th>
+          <th colspan="3">Observation</th>
+          <th colspan="4">R2R</th>
+          <th colspan="4">RxR</th>
+          <th rowspan="2">Mem.&darr;</th>
+        </tr>
+        <tr>
+          <th>RGB</th>
+          <th>Pano.</th>
+          <th>Odo.</th>
+          <th>NE&darr;</th>
+          <th>OS&uarr;</th>
+          <th>SR&uarr;</th>
+          <th>SPL&uarr;</th>
+          <th>NE&darr;</th>
+          <th>SR&uarr;</th>
+          <th>SPL&uarr;</th>
+          <th>nDTW&uarr;</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>HPN+DN</td><td></td><td>&check;</td><td>&check;</td>
+          <td>6.31</td><td>40.0</td><td>36.0</td><td>34.0</td>
+          <td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>VLN BERT</td><td></td><td>&check;</td><td>&check;</td>
+          <td>5.74</td><td>53.0</td><td>44.0</td><td>39.0</td>
+          <td>8.98</td><td>27.0</td><td>22.6</td><td>46.7</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>CMA</td><td></td><td>&check;</td><td>&check;</td>
+          <td>6.20</td><td>52.0</td><td>41.0</td><td>36.0</td>
+          <td>8.76</td><td>26.5</td><td>22.1</td><td>47.0</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>Reborn</td><td></td><td>&check;</td><td>&check;</td>
+          <td>5.40</td><td>57.0</td><td>50.0</td><td>46.0</td>
+          <td>5.98</td><td>48.6</td><td>42.0</td><td>63.3</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>ETPNav</td><td></td><td>&check;</td><td>&check;</td>
+          <td>4.71</td><td>65.0</td><td>57.0</td><td>49.0</td>
+          <td>5.64</td><td>54.7</td><td>44.8</td><td>61.9</td><td>&ndash;</td>
+        </tr>
+        <tr class="sep">
+          <td>Seq2Seq</td><td>&check;</td><td></td><td></td>
+          <td>7.77</td><td>37.0</td><td>25.0</td><td>22.0</td>
+          <td>12.10</td><td>13.9</td><td>11.9</td><td>30.8</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>LAW</td><td>&check;</td><td></td><td>&check;</td>
+          <td>6.83</td><td>44.0</td><td>35.0</td><td>31.0</td>
+          <td>10.90</td><td>8.0</td><td>8.0</td><td>38.0</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>CM2</td><td>&check;</td><td></td><td>&check;</td>
+          <td>7.02</td><td>41.0</td><td>34.0</td><td>27.0</td>
+          <td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>WS-MGMap</td><td>&check;</td><td></td><td>&check;</td>
+          <td>6.28</td><td>47.0</td><td>38.0</td><td>34.0</td>
+          <td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>ETPNav+FF</td><td>&check;</td><td></td><td>&check;</td>
+          <td>5.95</td><td>55.8</td><td>44.9</td><td>30.4</td>
+          <td>8.79</td><td>25.5</td><td>18.1</td><td>&ndash;</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>AO-Planner</td><td></td><td>&check;</td><td></td>
+          <td>5.55</td><td>59.0</td><td>47.0</td><td>33.0</td>
+          <td>7.06</td><td>43.3</td><td>30.5</td><td>50.1</td><td>&ndash;</td>
+        </tr>
+        <tr class="sep">
+          <td>NaVid-7B</td><td>&check;</td><td></td><td></td>
+          <td>5.47</td><td>49.0</td><td>37.0</td><td>35.0</td>
+          <td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>Uni-NaVid-7B*</td><td>&check;</td><td></td><td></td>
+          <td>5.58</td><td>53.3</td><td>47.0</td><td>42.7</td>
+          <td>6.24</td><td>48.7</td><td>40.9</td><td>&ndash;</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>NaVILA-7B*</td><td>&check;</td><td></td><td></td>
+          <td>5.22</td><td>62.5</td><td>54.0</td><td>49.0</td>
+          <td>6.77</td><td>49.3</td><td>44.0</td><td>58.8</td><td>&ndash;</td>
+        </tr>
+        <tr>
+          <td>StreamVLN-7B</td><td>&check;</td><td></td><td></td>
+          <td>5.43</td><td>62.5</td><td>52.8</td><td>47.2</td>
+          <td>6.72</td><td>48.6</td><td>42.5</td><td>60.2</td><td>19G</td>
+        </tr>
+        <tr>
+          <td>DecoVLN-7B*</td><td>&check;</td><td></td><td></td>
+          <td>5.01</td><td>63.5</td><td>56.3</td><td>50.5</td>
+          <td>5.73</td><td>54.2</td><td>46.3</td><td>63.5</td><td>17G</td>
+        </tr>
+        <tr>
+          <td>DualVLN-7B*</td><td>&check;</td><td></td><td></td>
+          <td>4.05</td><td>70.7</td><td>64.3</td><td>58.5</td>
+          <td>4.58</td><td>61.4</td><td>51.8</td><td>70.0</td><td>18G</td>
+        </tr>
+        <tr>
+          <td>InternVLA-N1-8.3B*</td><td>&check;</td><td></td><td></td>
+          <td>4.02</td><td>71.2</td><td>65.1</td><td>59.3</td>
+          <td>5.91</td><td>53.5</td><td>46.1</td><td>65.3</td><td>21G</td>
+        </tr>
+        <tr>
+          <td>AgentVLN-3B*</td><td>&check;</td><td></td><td></td>
+          <td>3.88</td><td>73.5</td><td>67.2</td><td>64.7</td>
+          <td>3.92</td><td>69.5</td><td>61.3</td><td>74.6</td><td>11G</td>
+        </tr>
+        <tr>
+          <td>PanoVLN-5B</td><td></td><td>&check;</td><td></td>
+          <td>3.10</td><td>79.7</td><td>73.9</td><td>67.9</td>
+          <td><b>3.14</b></td><td>74.1</td><td>63.9</td><td>71.4</td><td>12G</td>
+        </tr>
+        <tr class="ours">
+          <td>OrbitVLN-0.8B</td><td></td><td>&check;</td><td></td>
+          <td>4.56</td><td>69.8</td><td>63.6</td><td>55.9</td>
+          <td>4.50</td><td>64.9</td><td>54.3</td><td>67.1</td><td><b>2.4G</b></td>
+        </tr>
+        <tr class="ours">
+          <td>OrbitVLN-2B</td><td></td><td>&check;</td><td></td>
+          <td>3.23</td><td>77.9</td><td>71.8</td><td>66.2</td>
+          <td>3.71</td><td>71.5</td><td>60.8</td><td>71.9</td><td>5.1G</td>
+        </tr>
+        <tr class="ours best">
+          <td>OrbitVLN-4B</td><td></td><td>&check;</td><td></td>
+          <td><b>2.89</b></td><td><b>81.2</b></td><td><b>76.1</b></td><td><b>70.6</b></td>
+          <td>3.20</td><td><b>75.6</b></td><td><b>65.9</b></td><td><b>75.5</b></td><td>10G</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+      <p class="caption"><b>Table 1.</b> Comparison with state-of-the-art methods on the Val-Unseen splits of R2R-CE and RxR-CE. By default, all methods are trained exclusively on navigation data from R2R-CE and RxR-CE. * indicates training with additional large-scale datasets.</p>
+      <!-- <details>
+        <summary>Ablation Study</summary>
+        <p>We conduct systematic ablation studies on the RxR-CE Val-Unseen dataset. Introducing the Skill-Orchestrated Panoramic Navigation framework leads to a substantial improvement in navigation performance. Although incorporating ERP panoramic observations further improves navigation performance, its increased computational cost also results in higher inference latency. In contrast, APQ not only reduces inference latency but also further improves navigation performance by mitigating directional ambiguity caused by irrelevant visual cues.</p>
+        <div class="pair">
+          <div><div class="scroll" role="region" tabindex="0" aria-label="Ablation study">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>SO</th><th>ERP</th><th>APQ</th><th>NE&darr;</th><th>SR&uarr;</th><th>SPL&uarr;</th>
+              <th>Latency&darr;</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td><td></td><td></td><td>7.62</td><td>46.2</td><td>39.7</td><td>32s</td>
+            </tr>
+            <tr>
+              <td>&check;</td><td></td><td></td><td>4.16</td><td>67.2</td><td>58.3</td><td><b>31s</b></td>
+            </tr>
+            <tr>
+              <td>&check;</td><td>&check;</td><td></td><td>3.25</td><td>73.9</td><td>63.5</td><td>55s</td>
+            </tr>
+            <tr class="ours best">
+              <td>&check;</td><td>&check;</td><td>&check;</td><td><b>3.20</b></td><td><b>75.6</b></td>
+              <td><b>65.9</b></td><td>39s</td>
+            </tr>
+          </tbody>
+        </table> -->
+      </div>
+      <p class="caption"><b>Table 2.</b> Ablation study of different modules in RxR-CE. SO denotes the Skill-Orchestrated mechanism.</p></div>
+          <figure>
+        <button class="zoom" type="button" aria-label="Enlarge Ablation study of different ERP resolutions">
+          <img src="static/images/resolution_ablation.png" alt="Ablation study of different ERP resolutions" width="700" height="442" loading="lazy">
+        </button>
+        <figcaption><b>Figure.</b> Ablation study of different ERP resolutions.</figcaption>
+      </figure>
+        </div>
+      </details>
+      <details>
+        <summary>Implementation Details</summary>
+        <p>Our models are initialized from Qwen3.5-4B, 2B, and 0.8B. During training, we freeze the visual encoder and multimodal projection modules while fully fine-tuning the language model with AdamW (batch size 128, peak learning rate 2&times;10<sup>&minus;5</sup>, warmup ratio 0.03, BF16 precision). Historical observations contain up to eight uniformly sampled frames at a resolution of 512&times;256. Training ERP panoramas are maintained at 1024&times;512, while the default inference ERP input is 2048&times;1024. Forward-facing crops are sampled directly from the native ERP panoramas according to rectangular angular regions (110&deg;&times;90&deg;), with horizontal wrap-around supported and no perspective reprojection.</p>
+        <figure>
+        <button class="zoom" type="button" aria-label="Enlarge Comparison of different ERP mapping methods">
+          <img src="static/images/erp.png" alt="Comparison of different ERP mapping methods" width="800" height="874" loading="lazy">
+        </button>
+        <figcaption><b>ERP mapping.</b> Comparison of different ERP mapping methods under the same scene and different positions. Given that VLMs cannot effectively understand ERP images and are prone to disorientation, this increases the risk of missing key evidence and making spatial association errors.</figcaption>
+      </figure>
+        <figure>
+        <button class="zoom" type="button" aria-label="Enlarge Flowchart and prompts of OrbitVLN">
+          <img src="static/images/prompt.png" alt="Flowchart and prompts of OrbitVLN" width="800" height="1084" loading="lazy">
+        </button>
+        <figcaption><b>Flowchart and prompts of OrbitVLN.</b></figcaption>
+      </figure>
+      </details>
+    </section>
+    <section class="paper" id="BibTeX">
+      <h2>BibTeX</h2>
+      <div class="citation">
+        <button id="copy" aria-live="polite">Copy</button>
+        <pre><code>@misc{xin2026orbitvln,
+      title={OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation},
+      author={Zihao Xin and Wentong Li and Ning Zhang and Xuqi Yang and Ziyuan Huang and Bin Wang and Jie Qin and Sheng-Jun Huang},
+      year={2026},
+      % TODO: add the arXiv identifier and venue once available.
+}</code></pre>
+      </div>
+      <p class="caption">The arXiv identifier and venue will be added once available.</p>
+    </section>
+  </main>
+  <footer>This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, adapted from <a href="https://nerfies.github.io" target="_blank">Nerfies</a>. Feel free to reuse it under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a> license.</footer>
+  <dialog aria-label="Enlarged figure">
+    <button aria-label="Close">×</button>
+    <img alt="">
+  </dialog>
+</body>
+</html>
