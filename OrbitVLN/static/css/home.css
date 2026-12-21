@@ -145,7 +145,7 @@ body:has(dialog[open]) { overflow: hidden }
   h1 br { display: none }
   .authors { margin-top: 18px; font-size: 15px }
   .institutes { font-size: 13px }
-  .actions { gap: 6px; margin-top: 18px }
+  .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 160px)); gap: 8px; margin-top: 18px }
   .actions > * { padding: 0 10px; gap: 5px; font-size: 14px; height: 50px; border-radius: 14px }
   .actions button { display: grid; grid-template-columns: auto auto; gap: 0 4px; line-height: 1.1; padding-block: 6px }
   .actions small { grid-column: span 2; font-size: 10px }
