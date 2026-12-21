@@ -4,8 +4,8 @@ main:
     pdf:
     code: https://github.com/AllenXinn/OrbitVLN
     page: https://allenxinn.github.io/OrbitVLN/
-    image: ./OrbitVLN/static/images/framework.png
-    
+    image: ./assets/img/paper/orbitvln.gif
+
   - title: "AgentVLN: Towards Agentic Vision-and-Language Navigation"
     authors: <strong>Zihao Xin</strong>, Wentong Li, Yixuan Jiang, Ziyuan Huang, Bin Wang, Piji Li, Jianke Zhu, Jie Qin, Shengjun Huang
     conference_short: ECCV
