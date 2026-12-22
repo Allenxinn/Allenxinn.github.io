@@ -1,7 +1,7 @@
 main:
   - title: "OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation"
     authors: <strong>Zihao Xin</strong>, Wentong Li, Ning Zhang, Xuqi Yang, Ziyuan Huang, Bin Wang, Jie Qin, Sheng-Jun Huang
-    pdf:
+    pdf: https://arxiv.org/pdf/2612.34840
     code: https://github.com/AllenXinn/OrbitVLN
     page: https://allenxinn.github.io/OrbitVLN/
     image: ./assets/img/paper/orbitvln.gif

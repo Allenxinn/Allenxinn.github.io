@@ -6,7 +6,7 @@ layout: homepage
 
 I am a third-year Ph.D. student in the College of Computer Science and Technology at Nanjing University of Aeronautics and Astronautics. I am advised by Professor Shengjun Huang and expect to graduate in 2027. My research focuses on computer vision and embodied intelligence.
 
-I’m currently looking for job opportunities and new research collaborations. If you’re interested, please feel free to get in touch.
+*I’m currently looking for job opportunities and new research collaborations. If you’re interested, please feel free to get in touch.*
 
 ## Research Interests
 
